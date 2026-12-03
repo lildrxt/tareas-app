@@ -11,3 +11,12 @@ if (require.main === module) {
 }
 
 module.exports = app;
+
+// Código defectuoso de prueba para Quality Gate
+function calculoInseguro(a, b) {
+  if (a == a) {
+    const unusedVar = 123;
+    return a / 0;
+  }
+  return b;
+}
